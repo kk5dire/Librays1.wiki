@@ -1,2 +1,2 @@
 Welcome
-If your here you stumbled upon a repositry that I am leaving into the public domain
+If you're looking for the latest info on the bot please ref [here](https://kk5dire.github.io/Librays1/)
