@@ -1,1 +1,1 @@
-https://kk5dire.github.io/Librays1/
+[GitHub Pages](https://kk5dire.github.io/Librays1/)
